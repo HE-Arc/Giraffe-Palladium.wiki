@@ -30,5 +30,4 @@ Pour la réalisation, le framework web [Laravel](https://laravel.com/) a été c
 # Contraintes
 
 - Utilisation de Laravel
-- Le site web doit être fonctionnel
-- La charte graphique et le contenu du site internet doivent être cohérents avec la nouvelle charte graphique de la pharmacie Pillonel
+- Déploiement du site web
