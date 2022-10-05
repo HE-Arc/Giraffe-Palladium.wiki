@@ -1,3 +1,9 @@
+Membres :
+
+- Allemann Jonas
+- Chappuis Sébastien
+- Stouder Xavier
+
 # Contexte
 
 Le projet s'inscrit dans le cadre de la HES au sein de la HE-Arc, pour la formation de bachelor en ingénierie logicielle, en 3e année.
