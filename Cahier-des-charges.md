@@ -20,7 +20,8 @@ Pour la réalisation, le framework web [Laravel](https://laravel.com/) a été c
 
 # Objectifs principaux
 
-- Créer d'un compte et connexion
+- Concevoir un site web mobile first
+- Créer un compte et connexion
 - Ajouter et modifier un objet à prêter
 - Lister les objets empruntables
 - Demander l'emprunt d'un objet
@@ -30,7 +31,6 @@ Pour la réalisation, le framework web [Laravel](https://laravel.com/) a été c
 # Objectifs secondaires
 
 - Implémenter un système de recherche d'objets empruntables
-- Rendre le site responsive
 - Associer une image à un objet empruntable
 
 # Contraintes
