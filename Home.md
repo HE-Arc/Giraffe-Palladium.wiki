@@ -1,9 +1,15 @@
 **Giraffe Palladium**
 
+# Comité de pilotage
+
 Membres du groupe :
 - Allemann Jonas
 - Chappuis Sébastien
 - Stouder Xavier
+
+Superviseurs :
+- Wohlfahrt Alexander
+- Grunenwald David
 
 # Liens importants
 - Description du projet : https://github.com/HE-Arc/slides-devweb/wiki/Projets-2022-2023
