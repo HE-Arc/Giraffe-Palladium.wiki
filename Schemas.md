@@ -1,0 +1,59 @@
+# Schéma d'interaction
+
+![schema-interaction](https://user-images.githubusercontent.com/80265286/198898714-3e94dcb3-2bda-416a-aa58-87d2f97d1468.png)
+
+# Diagramme de la base de donnée
+
+![dbdiagram-io - Shema](https://user-images.githubusercontent.com/80265286/198898781-98febfa5-e229-4ec2-ae69-d27ae6ad69db.png)
+<details> 
+  <summary>Code pour le générer sous dbdiagram.io</summary>
+  
+```
+// Creating tables
+Table Users {
+  id int [pk]
+  email varchar [not null, unique]
+  password varchar [not null]
+  name varchar [not null] // will be displayed to others users
+  description varchar [null, default: null] // user is free to add some information about him
+}
+
+Table Items {
+  id int [pk]
+  owner int [not null] // not the owner of the item, but the owner who created the item
+  title varchar [not null]
+  description varchar [null, default: null]
+}
+
+
+Table Shares {
+    id int [pk]
+    item int [not null]
+    lender int [null, default: null]
+    borrower int [null, default: null]
+    nonuser_lender varchar [null, default: null] // If we lender an item to a user not registered in the DB
+    nonuser_borrower varchar [null, default: null] // If we borrow an item to a user not registered in the DB
+    since datetime [null, default: null]
+    deadline datetime [null, default: null]
+    displayed bool [default: true]
+    terminated bool [default: false] // the object was returned
+}
+
+Table Asks {
+  id int [pk]
+
+  item int [not null]
+  borrower int [not null]
+}
+
+
+// Creating references
+// > many-to-one; < one-to-many; - one-to-one; <> many-to-many
+Ref: Users.id > Items.owner
+Ref: Users.id > Shares.lender // 0 to 1 to allow non registered user
+Ref: Users.id > Shares.borrower // 0 to 1 to allow non registered user
+Ref: Items.id - Shares.item
+Ref: Asks.item < Items.id
+Ref: Asks.borrower < Users.id
+```
+</details>
