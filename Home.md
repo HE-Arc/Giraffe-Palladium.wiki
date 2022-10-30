@@ -43,12 +43,21 @@ Membres du groupe :
 | Git | 2.38.0 | Pour le gestionnaire de version, couplé avec GitLab |
 | Composer | 8.1.0 | Librairies + Mise en place du projet Laravel |
 | Laravel Framework | 9.36.4<br>(`php artisan --version`) | Framework utilisé pour le projet
+| XAMPP | 3.3.0 | Pour le serveur local (PHP, BdD, etc.) |
 
 
 ### Bibliothèques Composer
 Aucune spécifique en dehors des dépendances automatiques lors de la création d'un projet **Laravel**
 
 # Commandes utiles
-- Après avoir clone le projet : `composer install`
+- Après avoir clone le projet : 
+  - `composer install` (installation des dépendances)
+  - Faire une copie du fichier `.env.exemple` vers `.env` (à la racine du projet), puis changer : 
+    - `DB_DATABASE=GiraffePalladium` (ou tout autre nom de BDD)
+    - `DB_USERNAME=root`
+  - `php artisan key:generate` (génération de la clé d'application)
+  - `php artisan migrate` (créé la structure de la BDD)
+  - `php artisan db:seed` (envoie des données tests sur la BDD)
 
-
+# Sources
+- Déploiement du site sur le Docker : [Projet Vapeur](https://github.com/HE-Arc/Vapeur/wiki/Manuel-du-developpeur)
