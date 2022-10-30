@@ -14,7 +14,7 @@ Membres du groupe :
 
 - [Cahier des charges](./Cahier-des-charges)
 - [Maquettes](./Maquettes)
-- [Schéma](./Schemas)
+- [Schémas](./Schemas)
 
 # Logiciels et versions
 
