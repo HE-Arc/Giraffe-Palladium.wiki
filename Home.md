@@ -27,10 +27,10 @@ Superviseurs :
 ## Serveur
 | Nom | Version (local) | Version (VM) |
 |---|-----|---|
-| PHP | 8.1.0 | TODO |
-| MySql | 5.7.36 | TODO |
+| PHP | 8.1.0 | 8.1.0 |
+| MySql | 5.7.36 | 8.0.30 |
 | Apache | 2.4.51 | - |
-| NGINX | - | TODO |
+| NGINX | - | 1.18.0 |
 | PHPMyAdmin | 5.1.2 | - |
 
 ## Logiciels pour la documentation
