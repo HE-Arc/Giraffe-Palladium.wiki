@@ -65,5 +65,13 @@ Aucune spécifique en dehors des dépendances automatiques lors de la création 
   - `php artisan migrate` (créé la structure de la BDD)
   - `php artisan db:seed` (envoie des données tests sur la BDD)
 
+# Comptes
+Pour le rendu intermédiaire, les comptes sont générés de manière aléatoire grâce aux [`seeders`](https://github.com/HE-Arc/Giraffe-Palladium/blob/main/database/seeders/UserSeeder.php) et la [`factory`](https://github.com/HE-Arc/Giraffe-Palladium/blob/main/database/factories/UserFactory.php) qui utilise la fonction `fake()` de Laravel.
+- Leur adresse mail est visible sur la page listant tous les utilisateurs. Quand à leur mot de passe, il s'agit de `password`
+
+Un compte fixe est également créé _(simple et rapide de s'y connecter !)_ : 
+- email : `1@1`
+- mot de passe : `1`
+
 # Sources
 - Déploiement du site sur le Docker : [Projet Vapeur](https://github.com/HE-Arc/Vapeur/wiki/Manuel-du-developpeur)
