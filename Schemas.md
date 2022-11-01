@@ -4,7 +4,7 @@
 
 # Diagramme de la base de donnée
 
-![dbdiagram-io - Shema](https://user-images.githubusercontent.com/80265286/198898781-98febfa5-e229-4ec2-ae69-d27ae6ad69db.png)
+![dbdiagram-io - Shema](https://user-images.githubusercontent.com/80265286/199251118-9b5851fa-a632-4ee8-b473-f406d7f9c118.png)
 <details> 
   <summary>Code pour le générer sous dbdiagram.io</summary>
   
@@ -49,11 +49,12 @@ Table Asks {
 
 // Creating references
 // > many-to-one; < one-to-many; - one-to-one; <> many-to-many
-Ref: Users.id > Items.owner
-Ref: Users.id > Shares.lender // 0 to 1 to allow non registered user
-Ref: Users.id > Shares.borrower // 0 to 1 to allow non registered user
+Ref: Users.id < Items.owner
+Ref: Users.id < Shares.lender // 0 to 1 to allow non registered user
+Ref: Users.id < Shares.borrower // 0 to 1 to allow non registered user
 Ref: Items.id - Shares.item
-Ref: Asks.item < Items.id
-Ref: Asks.borrower < Users.id
+Ref: Asks.item > Items.id
+Ref: Asks.borrower > Users.id
+
 ```
 </details>
