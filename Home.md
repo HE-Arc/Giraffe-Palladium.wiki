@@ -67,10 +67,11 @@ Aucune spécifique en dehors des dépendances automatiques lors de la création 
   - `php artisan db:seed` (envoie des données tests sur la BDD)
 
 ## Fast forward merge yourbranch -> main
-`git checkout main`
-`git merge --ff-only yourbranch`
-`git push`
-
+```bash
+git checkout main`
+git merge --ff-only yourbranch
+git push
+```
 ### Wtf ?
 L'UI de GitHub supporte trois méthodes de merge :
 1. Merge pull request --> conserve la signature, mais génère un commit de merge et laisse un historique non linéaire
