@@ -68,7 +68,7 @@ Aucune spécifique en dehors des dépendances automatiques lors de la création 
 
 ## Fast forward merge yourbranch -> main
 ```bash
-git checkout main`
+git checkout main
 git merge --ff-only yourbranch
 git push
 ```
