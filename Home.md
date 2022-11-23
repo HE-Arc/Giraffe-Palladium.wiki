@@ -56,6 +56,7 @@ Superviseurs :
 Aucune spécifique en dehors des dépendances automatiques lors de la création d'un projet **Laravel**
 
 # Commandes utiles
+## Getting started
 - Après avoir clone le projet : 
   - `composer install` (installation des dépendances)
   - Faire une copie du fichier `.env.exemple` vers `.env` (à la racine du projet), puis changer : 
@@ -64,6 +65,18 @@ Aucune spécifique en dehors des dépendances automatiques lors de la création 
   - `php artisan key:generate` (génération de la clé d'application)
   - `php artisan migrate` (créé la structure de la BDD)
   - `php artisan db:seed` (envoie des données tests sur la BDD)
+
+## Fast forward merge yourbranch -> main
+`git checkout main`
+`git merge --ff-only yourbranch`
+`git push`
+
+### Wtf ?
+L'UI de GitHub supporte trois méthodes de merge :
+1. Merge pull request --> conserve la signature, mais génère un commit de merge et laisse un historique non linéaire
+2. Squash and merge --> conserve la signature, mais fusionne tous les commits en un seul
+3. Rebase and merge --> conserve les commits et l'historique linéaire, mais détruit la signature en réécrivant tous les commits précédents.
+
 
 # Comptes
 Pour le rendu intermédiaire, les comptes sont générés de manière aléatoire grâce aux [`seeders`](https://github.com/HE-Arc/Giraffe-Palladium/blob/main/database/seeders/UserSeeder.php) et la [`factory`](https://github.com/HE-Arc/Giraffe-Palladium/blob/main/database/factories/UserFactory.php) qui utilise la fonction `fake()` de Laravel.
