@@ -72,11 +72,14 @@ git checkout main
 git merge --ff-only yourbranch
 git push
 ```
+
 ### Wtf ?
 L'UI de GitHub supporte trois méthodes de merge :
 1. Merge pull request --> conserve la signature, mais génère un commit de merge et laisse un historique non linéaire
 2. Squash and merge --> conserve la signature, mais fusionne tous les commits en un seul
 3. Rebase and merge --> conserve les commits et l'historique linéaire, mais détruit la signature en réécrivant tous les commits précédents.
+
+Du coup si on veut conserver les commits, leur signature et garder un historique flat : fast-forward merge.
 
 
 # Comptes
