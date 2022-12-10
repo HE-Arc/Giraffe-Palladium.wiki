@@ -12,7 +12,7 @@
 # Diagramme de la base de donnée
 
 
-![dbdiagram-io - Shema_revue-2022-12-14](https://user-images.githubusercontent.com/80265286/205507004-95720d26-a63b-44aa-a828-a8b5ac766c2d.png)
+![dbdiagram-io - Shema_revue-2022-12-10](https://user-images.githubusercontent.com/80265286/206851536-fea9f21e-31d0-4b3e-9ae3-e17d6a585338.png)
 
 <details> 
   <summary>Code pour le générer sous dbdiagram.io</summary>
@@ -29,7 +29,7 @@ Table Users {
 
 Table Items {
   id int [pk]
-  owner int [not null] // not the owner of the item, but the owner who created the item
+  owner_id int [not null] // not the owner of the item, but the owner who created the item
   title varchar [not null]
   description varchar [null, default: null]
   listed bool [default: true]
@@ -38,9 +38,9 @@ Table Items {
 
 Table Shares {
     id int [pk]
-    item int [not null]
-    lender int [null, default: null]
-    borrower int [null, default: null]
+    item_id int [not null]
+    lender_id int [null, default: null]
+    borrower_id int [null, default: null]
     nonuser_lender varchar [null, default: null] // If we lender an item to a user not registered in the DB
     nonuser_borrower varchar [null, default: null] // If we borrow an item to a user not registered in the DB
     since datetime [null, default: null]
@@ -51,19 +51,19 @@ Table Shares {
 Table Asks {
   id int [pk]
 
-  item int [not null]
-  borrower int [not null]
+  item_id int [not null]
+  borrower_id int [not null]
 }
 
 
 // Creating references
 // > many-to-one; < one-to-many; - one-to-one; <> many-to-many
-Ref: Users.id < Items.owner
-Ref: Users.id < Shares.lender // 0 to 1 to allow non registered user
-Ref: Users.id < Shares.borrower // 0 to 1 to allow non registered user
-Ref: Items.id < Shares.item
-Ref: Asks.item > Items.id
-Ref: Asks.borrower > Users.id
+Ref: Users.id < Items.owner_id
+Ref: Users.id < Shares.lender_id // 0 to 1 to allow non registered user
+Ref: Users.id < Shares.borrower_id // 0 to 1 to allow non registered user
+Ref: Items.id < Shares.item_id
+Ref: Asks.item_id > Items.id
+Ref: Asks.borrower_id > Users.id
 ```
 </details>
 
