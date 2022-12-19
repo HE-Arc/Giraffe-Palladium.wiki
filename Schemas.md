@@ -1,6 +1,6 @@
 # Schéma d'interaction
 
-![schema-interaction_revue-2022-12-04](https://user-images.githubusercontent.com/80265286/205507072-ecf964d3-1916-4023-a9a2-93c86df91386.png)
+![schema-interaction_revue-2022-12-19](https://user-images.githubusercontent.com/80265286/208540906-564faed9-a3a8-4b62-911c-fab26a9c71e7.png)
 
 <details> 
   <summary>Ancienne version (prévu initialement)</summary>
