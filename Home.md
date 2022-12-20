@@ -93,7 +93,8 @@ Un compte fixe est également créé _(simple et rapide de s'y connecter !)_ :
 # Déploiement automatique
 Le déploiement automatique utilise [ssh-action](https://github.com/appleboy/ssh-action) pour se connecter au serveur et effectuer les commandes appropriées.
 Cela nécessite la définition de secrets d'environnement (notamment la clé privée) sur GitHub, et l'ajout d'une clé publique sur le serveur.
-Cependant le serveur contient un crontab qui reset les clés autorisées toutes les minutes. Il est donc nécessaire de retirer cette tâche cron en supprimant la ligne présente dans le fichier ouvert avec `sudo crontab -e`.
+
+Cependant, le serveur contient une tâche cron qui reset les clés autorisées toutes les minutes. Il est donc nécessaire de retirer cette tâche en supprimant la ligne présente dans le fichier ouvert par la commande `sudo crontab -e`.
 
 # Sources
 - Déploiement du site sur le Docker : [Projet Vapeur](https://github.com/HE-Arc/Vapeur/wiki/Manuel-du-developpeur)
