@@ -84,12 +84,14 @@ Du coup si on veut conserver les commits, leur signature et garder un historique
 
 # Comptes
 Sur le site mis en ligne, les comptes ont été généré une fois de manière aléatoire grâce aux [`seeders`](https://github.com/HE-Arc/Giraffe-Palladium/blob/main/database/seeders/UserSeeder.php) et la [`factory`](https://github.com/HE-Arc/Giraffe-Palladium/blob/main/database/factories/UserFactory.php) qui utilise la fonction `fake()` de Laravel.
-- Leur adresse mail est visible sur la page listant tous les utilisateurs. Quand à leur mot de passe, il s'agit de `password`.
+- Leur adresse mail (`@exemple.`) est visible sur la page listant tous les utilisateurs. Quand à leur mot de passe, il s'agit de `password`.
 
 Des comptes fixes ont également été créé _(simple et rapide de s'y connecter !)_ : 
 - email : `1@1`; `2@2`; `3@3`
 - mot de passe : `1`; `2`; `3`
-- Des exemples de données (objets, partages, demandes) sont présent sur ces comptes
+- Des exemples de données (objets, partages, demandes) sont présent sur ces comptes.
+
+Comme le site est disponible à tout le monde, il se peut que d'autres utilisateurs aient été créés.
 
 # Déploiement automatique
 Le déploiement automatique utilise [ssh-action](https://github.com/appleboy/ssh-action) pour se connecter au serveur et effectuer les commandes appropriées.
