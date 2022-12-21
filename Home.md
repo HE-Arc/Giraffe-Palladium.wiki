@@ -83,12 +83,13 @@ Du coup si on veut conserver les commits, leur signature et garder un historique
 
 
 # Comptes
-Pour le rendu intermédiaire, les comptes sont générés de manière aléatoire grâce aux [`seeders`](https://github.com/HE-Arc/Giraffe-Palladium/blob/main/database/seeders/UserSeeder.php) et la [`factory`](https://github.com/HE-Arc/Giraffe-Palladium/blob/main/database/factories/UserFactory.php) qui utilise la fonction `fake()` de Laravel.
-- Leur adresse mail est visible sur la page listant tous les utilisateurs. Quand à leur mot de passe, il s'agit de `password`
+Sur le site mis en ligne, les comptes ont été généré une fois de manière aléatoire grâce aux [`seeders`](https://github.com/HE-Arc/Giraffe-Palladium/blob/main/database/seeders/UserSeeder.php) et la [`factory`](https://github.com/HE-Arc/Giraffe-Palladium/blob/main/database/factories/UserFactory.php) qui utilise la fonction `fake()` de Laravel.
+- Leur adresse mail est visible sur la page listant tous les utilisateurs. Quand à leur mot de passe, il s'agit de `password`.
 
-Un compte fixe est également créé _(simple et rapide de s'y connecter !)_ : 
-- email : `1@1`
-- mot de passe : `1`
+Des comptes fixes ont également été créé _(simple et rapide de s'y connecter !)_ : 
+- email : `1@1`; `2@2`; `3@3`
+- mot de passe : `1`; `2`; `3`
+- Des exemples de données (objets, partages, demandes) sont présent sur ces comptes
 
 # Déploiement automatique
 Le déploiement automatique utilise [ssh-action](https://github.com/appleboy/ssh-action) pour se connecter au serveur et effectuer les commandes appropriées.
