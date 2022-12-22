@@ -22,6 +22,12 @@ Superviseurs :
 - [Maquettes](./Maquettes)
 - [Schémas](./Schemas)
 
+# Présentation
+
+[Présentation.pptx](https://github.com/HE-Arc/Giraffe-Palladium/files/10286468/Presentation.pptx)
+
+[Présentation.mp4](https://user-images.githubusercontent.com/80265286/209124718-fef689f7-673d-4427-a26c-b12862824868.mp4)
+
 # Logiciels et versions
 
 ## Serveur
